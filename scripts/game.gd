@@ -9,6 +9,9 @@ const U := 16.0 # 2D pixels per 3D unit
 var view_root: Node3D
 var cam3d: Camera3D
 var sub: SubViewport
+## Level handoff between the game and the editor (empty = none).
+var editor_data: Dictionary = {}
+var playtest: Dictionary = {}
 
 func _ready() -> void:
 	_setup_inputs()
