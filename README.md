@@ -5,6 +5,11 @@ Platforms are solid inside the light and fade out of existence outside it.
 
 ![preview](docs/preview.png)
 
+## Play in the browser
+The web build lives in `docs/play`. Enable GitHub Pages (Settings > Pages > Deploy from a branch >
+this branch, folder `/docs`) and play at `https://sugnauk.github.io/Platformer/play/`.
+Re-export with `godot --headless --path . --export-release Web docs/play/index.html`.
+
 ## Controls
 | Action | Input |
 |---|---|

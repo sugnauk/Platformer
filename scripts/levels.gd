@@ -69,6 +69,8 @@ static func all() -> Array:
 	for l in LEVELS:
 		list.append(l)
 	for dir in [PROJECT_DIR, USER_DIR]:
+		if not DirAccess.dir_exists_absolute(dir):
+			continue
 		var names := DirAccess.get_files_at(dir)
 		names.sort()
 		for n in names:
